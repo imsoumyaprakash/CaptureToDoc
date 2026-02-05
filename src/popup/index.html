@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CaptureToDoc</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <div class="logo">📝</div>
+    <h1>CaptureToDoc</h1>
+    <p>Capture & Document Workflows</p>
+  </div>
+
+  <div id="recording-status" class="status hidden">
+    <span class="pulse"></span>
+    Recording in progress...
+  </div>
+
+  <button id="start-btn" class="btn btn-primary">
+    ⏺ Start Recording
+  </button>
+
+  <button id="stop-btn" class="btn btn-danger hidden">
+    ⏹ Stop Recording
+  </button>
+
+  <button id="sidepanel-btn" class="btn btn-secondary">
+    Open Dashboard
+  </button>
+
+  <script src="popup.js"></script>
+</body>
+</html>
